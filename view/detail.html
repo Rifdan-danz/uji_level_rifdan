@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../src/output.css" />
+    <title>Detail Produk</title>
+  </head>
+  <body class="bg-neutral-primary">
+    <!-- Navbar -->
+    <nav
+      class="bg-neutral-primary fixed w-full z-20 top-0 start-0 border-b border-default"
+    >
+      <div
+        class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4"
+      >
+        <a
+          href="product.html"
+          class="flex items-center gap-3 text-lg font-semibold text-heading hover:opacity-90 transition-opacity"
+        >
+          <span
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-brand text-white text-sm font-bold"
+            >R</span
+          >
+          <span>RFDN Store</span>
+        </a>
+        <div class="flex items-center md:order-2">
+          <a
+            href="product.html"
+            class="inline-flex items-center justify-center text-white bg-brand hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-xs font-medium rounded-base text-base px-5 py-3 focus:outline-none"
+            >Kembali ke Produk</a
+          >
+        </div>
+      </div>
+    </nav>
+    <!-- Main content -->
+    <main class="pt-32 pb-12 px-4 mx-auto max-w-screen-xl space-y-16">
+      <!-- Detail Section -->
+      <div
+        id="detail-product"
+        class="bg-white rounded-[2rem] border border-slate-200 p-8 md:p-12 shadow-sm"
+      >
+        <!-- Loading state -->
+        <div class="flex justify-center py-20">
+          <div
+            class="animate-spin rounded-full h-12 w-12 border-b-2 border-sky-500"
+          ></div>
+        </div>
+      </div>
+
+      <!-- Recommendations Section -->
+      <section id="recommendations-section" class="space-y-8">
+        <div class="text-center">
+          <h2 class="text-2xl font-bold text-slate-900">Rekomendasi Produk</h2>
+          <p class="text-slate-500 mt-2">
+            Mungkin Anda juga menyukai produk ini
+          </p>
+        </div>
+        <div
+          id="recommendations-container"
+          class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 justify-center"
+        ></div>
+      </section>
+    </main>
+
+    <script src="../script/cart.js"></script>
+    <script src="../script/detail.js"></script>
+  </body>
+</html>

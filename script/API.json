@@ -1,0 +1,147 @@
+[
+    {
+    "id": 1,
+    "name": "Adidas Predator",
+    "description": "Sepatu Sepak Bola Predator Elite Lidah Fold-Over Firm Ground",
+    "price": "Rp.4.600.000,00",
+    "image": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/b4bb4a5ee9d04e6f89ad433fa243a37a_9366/Sepatu_Sepak_Bola_Predator_Elite_Lidah_Fold-Over_Firm_Ground_Merah_JS0380_HM1.jpg",
+    "category": "Adidas",
+    "rating": "4.9",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 2,
+    "name": "Adidas Predator",
+    "description": "Sepatu Sepak Bola Predator Elite Lidah Fold-Over Firm Ground",
+    "price": "Rp.4.600.000,00",
+    "image": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/8f03648203b64e048bc271fa3eac2144_9366/Sepatu_Sepak_Bola_Predator_Elite_Lidah_Fold-Over_Firm_Ground_Abu-abu_JS0379_HM1.jpg",
+    "category": "Adidas",
+    "rating": "4.7",
+    "stock": 50,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 3,
+    "name": "Adidas F50",
+    "description": "Sepatu Bola F50 ELITE Firm Ground",
+    "price": "Rp.3.800.000,00",
+    "image": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/894dafa93c794952aaf76c48c2df884e_9366/Sepatu_Bola_F50_ELITE_Firm_Ground_Biru_JR6450_HM1.jpg",
+    "category": "Adidas",
+    "rating": "4.2",
+    "stock": 49,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+,{
+    "id": 4,
+    "name": "Adidas F50",
+    "description": "Sepatu Sepak Bola F50 Elite Firm Ground",
+    "price": "Rp.3.800.000,00",
+    "image": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/790d2b1bf8934e3d9512cc6d2508bc12_9366/Sepatu_Sepak_Bola_F50_Elite_Firm_Ground_Kuning_JR6457_HM1.jpg",
+    "category": "Adidas",
+    "rating": "4.5",
+    "stock": 44,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id":  5,
+    "name": "Nike Mercurial",
+    "description": "Nike Mercurial Vapor 17 Elite",
+    "price": "Rp 4.099.000",
+    "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f9fff01c-0b8d-428f-aa3f-05fd72f3a748/VAPOR+17+ELITE+AG-PRO+T.png",
+    "category": "Nike",
+    "rating": "4.8",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 6,
+    "name": "Nike Mercurial",
+    "description": "Nike Mercurial Superfly 11 Elite",
+    "price": "Rp 4.669.000",
+    "image": "https://static.nike.com/a/images/t_web_pdp_535_v2/f_auto,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/55edc212-59f2-4e17-ac38-7c68cb42fb47/ZM+SUPERFLY+11+ELITE+FG+T.png",
+    "category": "Nike",
+    "rating": "4.6",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 7,
+    "name": "Nike Phantom Elit",
+    "description": "Nike Phantom 6 Low Academy By You",
+    "price": "Rp 1.729.000",
+    "image": "https://api.nike.com/customization/images/v2?vn=2&bi=e7d51794-ee4b-4a0f-9a43-5c87cb0c9683&bs=1758060901564&bgc=f5f5f5&qlt=90&wid=864&designs=PgaIEAAFUEAMAFGCpBtgdgYoAwAQACA-wgPMCbAUAMgBEAFAPYoAqAngFsDZALQN8BtALQCEAdAA5AEYDYAYICJAWwBLANQCqBAL0BhAAQAUgGkBrAFZMAKAEoAUgAMAPgDGAzADwAHAH8A+TgCKAFEAV8AAmg4A4gCkAE8AjzAAtwCXcLFyAKcAhgDXTgCCANASACsA7ACNlAATAPsASAB1ABcwAKUAIqYAHQCzAO0FtB4A5A0AvAD0AHtCADe5LgDDAHpTALjEGwBmACA2LhsAdxy0AD0APBgAbBwArQDeAN2mAEUARm8AlQAmACEES4AJSsYU6cgI-waAEQAIsAe8yAFcABoALIATgAPjao7HBAD9DQAkAATgAV7TqxwAQQBlgC7hgAMwA3JAAT4Aa5iALWGagAMV+AD6AMQAQ4AhSy0AB334AeFiHkM8x23wA+gAmgAehnONgA5nIAFwAU2OABwAHGXYKrMAAVYATAAMABvwXOBWNKSaaHOooAmABjgAkABsAJwAA9MAAkALkAercqwGTFRAHA8ABZf45y6ExkAHZsAFYrGGAJIAKgAZNbRQBuQLLGY5gARqYANcdUYYuAB5ACZLgAfFqADLijyMkkCfy0gBYyYAG5QAK8gACiNQA666ZNjaQAw5MAH-pkQA0tkSVfjXChRHOe18wAyly1gB+uQtAA0wIEYwvmFgALFNAADwAU-WHwAH8AAsAOGXAAYAA2gAv0kwLUJceBAQABQADQAjtkGz5pRADj8qdAAlgAkwAcAALB4wKGBYADxQo8AA1SGzw3J6TQ8HgoHPH2SR8myACDtYiAAMccQgbAQABJxBKFwUYAEeRFIADO1B7LSADJ9EQOUBQAAqlAAGUgfBjgAVeQwIAOnfAAX56AAOEaUWaeoUnAopIGwZYDAAqAAxm4dQAEIBSGAC+2FAZO1n0CAGwOKKhXnNoooALQYDOWVFO6Lh1AAeRA1nYnwQrojUAzIkZAAJ9AAM+ogAynUMBJaudSirSX4wZVKGNvKlVYPR7VuDsLQoNalYAJH0AAgL88woIE2TzNhughkFM49PF9AAOrou11AALoXaiYTykkhIiG8aH+JOkrsVAQA",
+    "category": "Nike",
+    "rating": "5.0",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 8,
+    "name": "Nike Phantom ",
+    "description": "Nike Phantom 6 Low Academy By You",
+    "price": "Rp 1.729.000",
+    "image": "https://api.nike.com/customization/images/v2?vn=2&bi=e7d51794-ee4b-4a0f-9a43-5c87cb0c9683&bs=1758060901564&bgc=f5f5f5&qlt=90&wid=864&designs=PgaIEAAFUEAMAFGCpBtgcQLYAwAQACA-wgPMAuSAIQAoAEA9gKgArA8gL0CSAtwNoCqATQBkARgAHAI4AjARK4AFgLUA1AL8B3gHJgKAG4BnAJoCAAcQDYAQksAHAGMBzADwBjAOMBzjwGQARQC0AZgBngFIQAHYAGQBCgAMALgBBAG8AN4AImAoAfgAvgA8APoAxbykAV4ByAE6AZIAKAA2AJRiATYAQBCYsBABKgA+ALwATACkAR4yYsQBIUIAmACMAfOIAY6wAVwBhAFYAYjR1AAeeAGnO1QBsgAKAFIAqOABh5YBpACEASk6+LBpABEAGqAO0AGgAy8tiABcxQAK4AlgB9RYZABsAB2KABvhIAKYAtABqAAaABqAOkfAAxAHuAFU0BinG4ADgAdrs5igALgATgAvABbAATugAOosANykgDueQAhgA1vhSAChX0xABYnKdRhFxvyAFFuADFABOAKtCEAAF5+AGcAOoAfwdwB+21eADAUgBmtBFABQACxMboADMVUhsNwggBlACSmRAGgAg0NAgBPbgq2IAehwAE6qppcJwAcoA6Cm0P0AAEMgBpACtsQguABrEEABowLgAngAlgA+lIAPwA-gCfywAaABBgBuADh5KbAgAK1UASOFNoA+wUKDALRiAPQACwAdat3QAum8-KIAQIITgAQ4sAJMAOE2AAZosACiAD9NwABcALvjEIACIHy6iAAB42IAJkAMpSFOcQAPHDnSgQMly1KtgAh8Y-h+pqFQANA9sihIAD3us6ACtACKU4AAPijIkwACUFLWGAAPXKgQRTUv2qiRos7QAKYALIRE0ACwAEWnEAAtAB5ADXPbGE0qxzppCoxHwxgCAAWQZYKIgAe2kqxgAAIqGeTUgAHdsVDtAA4HQiLEouKAGTQxCaAANgAoP0ACzPYRBCACXAASGx6QA68u4aqgyhJNHibCjHSGwKllORNsepIPDIU5FpSYhcKoRZWgAvslDIeDuNyqOuwS6FOAB+MAADASOoobIjQEGuvuElzsKBGcRUspYAAYZMeIMLqFDHu+mJ+Sd7RuAyNpYB8EEDQAjVO641IonWLHYpyygAJGCDp4pqcRcOoHg0OYEHUt9PAQXAO6IuoqIEMYiJck+bDLgA8FAQA",
+    "category": "Nike",
+    "rating": "5.0",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 9,
+    "name": "Ortus VOLT V3",
+    "description": "VOLT V3 FG White Pink Cyan",
+    "price": "Rp 399,000.00",
+    "image": "https://ortuseightdev.id/image-web-commerce/productimg/11010779_VOLT_V3_FG_-_WHITE_PINK_CYANArtboard_1.jpg",
+    "category": "Ortus",
+    "rating": "4.9",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 10,
+    "name": "Ortus CATALYST LEGION V6",
+    "description": "CATALYST LEGION V6 FG Cloud Blue",
+    "price": "Rp 678,030.00",
+    "image": "https://ortuseightdev.id/image-web-commerce/productimg/11010731_CATALYST_LEGION_V6_FG_-_CLOUD_BLUE_Artboard_1.jpg",
+    "category": "Ortus",
+    "rating": "4.9",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 11,
+    "name": "Ortus SPARK",
+    "description": "SPARK FG Aqua Pink White",
+    "price": "Rp 367,630.00",
+    "image": "https://ortuseightdev.id/image-web-commerce/productimg/11010766_SPARK_FG_-_AQUA_PINK_WHITEArtboard_1.jpg",
+    "category": "Ortus",
+    "rating": "4.9",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    ,{
+    "id": 12,
+    "name": "Adidas Predator",
+    "description": "CATALYST LIBERTE V5 FG JR White Pink Vortex",
+    "price": "Rp 349,000.00",
+    "image": "https://ortuseightdev.id/image-web-commerce/productimg/11010751_CATALYST_LIBERTE_V5_FG_JR_Artboard_1.jpg",
+    "category": "Ortus",
+    "rating": "4.9",
+    "stock": 52,
+    "created_at": "2026-05-14 13:25:27.326842"
+  }
+
+    
+]

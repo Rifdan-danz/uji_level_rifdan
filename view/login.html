@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="../src/output.css" />
+    <title>Login</title>
+  </head>
+  <body class="pt-6">
+    <nav
+      class="bg-white fixed top-0 left-0 right-0 z-50 border-b border-gray-200 shadow-sm"
+    >
+      <div
+        class="max-w-screen-xl mx-auto flex items-center justify-between gap-4 px-6 py-4"
+      >
+        <a
+          href="product.html"
+          class="flex items-center gap-3 text-lg font-semibold text-heading hover:opacity-90 transition-opacity"
+        >
+          <span
+            class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-brand text-white text-sm font-bold"
+            >T</span
+          >
+          <span>RFDN Store</span>
+        </a>
+        <div class="flex items-center gap-4 text-sm font-medium text-heading">
+          <a href="product.html" class="hover:text-brand transition-colors"
+            >Home</a
+          >
+          <a href="kerangjang.html" class="hover:text-brand transition-colors"
+            >Keranjang</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main class="min-h-screen flex items-center justify-center">
+      <div class="w-full max-w-md bg-white rounded-lg p-6 shadow-md mt-12">
+        <h1 class="text-2xl font-semibold mb-4">Login</h1>
+        <p class="text-sm text-muted mb-4">
+          Masukkan username dan password untuk login (disimpan di localStorage).
+        </p>
+        <label class="block text-sm mb-1">Username</label>
+        <input
+          id="username"
+          class="w-full border border-default rounded-base px-3 py-2 mb-4"
+          placeholder="Username kamu"
+        />
+        <label class="block text-sm mb-1">Password</label>
+        <input
+          id="password"
+          type="password"
+          class="w-full border border-default rounded-base px-3 py-2 mb-4"
+          placeholder="Password kamu"
+        />
+        <div class="flex justify-end space-x-2">
+          <a href="product.html" class="px-4 py-2 rounded-base border">Batal</a>
+          <button
+            id="submit"
+            class="px-4 py-2 rounded-base bg-brand text-white"
+          >
+            Login
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <script src="../script/auth.js"></script>
+    <script src="../script/login/login.js"></script>
+  </body>
+</html>
